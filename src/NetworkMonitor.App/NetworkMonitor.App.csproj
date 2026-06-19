@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NetworkMonitor.Core\NetworkMonitor.Core.csproj" />
+    <ProjectReference Include="..\NetworkMonitor.Infrastructure\NetworkMonitor.Infrastructure.csproj" />
+    <ProjectReference Include="..\NetworkMonitor.Capture\NetworkMonitor.Capture.csproj" />
+    <ProjectReference Include="..\NetworkMonitor.Analyzer\NetworkMonitor.Analyzer.csproj" />
+    <ProjectReference Include="..\NetworkMonitor.Notifications\NetworkMonitor.Notifications.csproj" />
+    <ProjectReference Include="..\NetworkMonitor.Presentation\NetworkMonitor.Presentation.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

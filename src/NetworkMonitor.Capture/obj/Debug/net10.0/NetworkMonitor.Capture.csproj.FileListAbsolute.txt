@@ -1,0 +1,17 @@
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.csproj.AssemblyReference.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.GeneratedMSBuildEditorConfig.editorconfig
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.AssemblyInfoInputs.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.AssemblyInfo.cs
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.csproj.CoreCompileInputs.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Capture.deps.json
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Capture.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Capture.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Core.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Core.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkM.574DB3AC.Up2Date
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/refint/NetworkMonitor.Capture.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/NetworkMonitor.Capture.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/obj/Debug/net10.0/ref/NetworkMonitor.Capture.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Infrastructure.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Capture/bin/Debug/net10.0/NetworkMonitor.Infrastructure.pdb

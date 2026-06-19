@@ -1,0 +1,11 @@
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/NetworkMonitor.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/NetworkMonitor.Core.AssemblyInfoInputs.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/NetworkMonitor.Core.AssemblyInfo.cs
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/NetworkMonitor.Core.csproj.CoreCompileInputs.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/bin/Debug/net10.0/NetworkMonitor.Core.deps.json
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/bin/Debug/net10.0/NetworkMonitor.Core.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/bin/Debug/net10.0/NetworkMonitor.Core.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/NetworkMonitor.Core.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/refint/NetworkMonitor.Core.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/NetworkMonitor.Core.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Core/obj/Debug/net10.0/ref/NetworkMonitor.Core.dll

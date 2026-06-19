@@ -1,0 +1,17 @@
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Analyzer.deps.json
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Analyzer.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Analyzer.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Core.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Core.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.csproj.AssemblyReference.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.GeneratedMSBuildEditorConfig.editorconfig
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.AssemblyInfoInputs.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.AssemblyInfo.cs
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.csproj.CoreCompileInputs.cache
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkM.7D2B8F48.Up2Date
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/refint/NetworkMonitor.Analyzer.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/NetworkMonitor.Analyzer.pdb
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/obj/Debug/net10.0/ref/NetworkMonitor.Analyzer.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Infrastructure.dll
+/home/fedecalta/network-monitor/src/NetworkMonitor.Analyzer/bin/Debug/net10.0/NetworkMonitor.Infrastructure.pdb

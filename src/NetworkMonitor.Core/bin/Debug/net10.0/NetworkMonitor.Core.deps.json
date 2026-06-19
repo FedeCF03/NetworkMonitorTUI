@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "NetworkMonitor.Core/1.0.0": {
+        "runtime": {
+          "NetworkMonitor.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "NetworkMonitor.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "xSVELM6AAp8=",
+  "success": true,
+  "projectFilePath": "/home/fedecalta/network-monitor/src/NetworkMonitor.Presentation/NetworkMonitor.Presentation.csproj",
+  "expectedPackageFiles": [
+    "/home/fedecalta/.nuget/packages/nstack.core/1.1.1/nstack.core.1.1.1.nupkg.sha512",
+    "/home/fedecalta/.nuget/packages/system.codedom/8.0.0/system.codedom.8.0.0.nupkg.sha512",
+    "/home/fedecalta/.nuget/packages/system.management/8.0.0/system.management.8.0.0.nupkg.sha512",
+    "/home/fedecalta/.nuget/packages/terminal.gui/1.17.0/terminal.gui.1.17.0.nupkg.sha512"
+  ],
+  "logs": []
+}
